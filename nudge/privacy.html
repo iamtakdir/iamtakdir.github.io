@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy Policy for Nudge, a personal focus and task reminder app for Android.">
+  <title>Nudge — Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --background: #f5f7fb;
+      --surface: #ffffff;
+      --text: #172033;
+      --muted: #596579;
+      --accent: #315ee8;
+      --border: #e1e6ef;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #101522;
+        --surface: #1a2232;
+        --text: #edf2ff;
+        --muted: #b2bdd0;
+        --accent: #9db4ff;
+        --border: #303b4f;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 2rem 1rem;
+      background: var(--background);
+      color: var(--text);
+      font: 16px/1.7 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    main {
+      width: min(100%, 760px);
+      margin: 0 auto;
+      padding: clamp(1.5rem, 6vw, 3.5rem);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 1.5rem;
+      box-shadow: 0 1.5rem 4rem rgb(20 35 70 / 8%);
+    }
+
+    .eyebrow {
+      margin: 0 0 .5rem;
+      color: var(--accent);
+      font-size: .8rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2rem, 7vw, 3rem);
+      line-height: 1.15;
+      letter-spacing: -.04em;
+    }
+
+    h2 { margin: 2rem 0 .5rem; font-size: 1.2rem; }
+    p, li { color: var(--muted); }
+    p { margin: .75rem 0; }
+    ul { padding-left: 1.4rem; }
+    li + li { margin-top: .5rem; }
+    a { color: var(--accent); }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+
+    .effective-date { margin-top: .75rem; }
+    footer {
+      margin-top: 2.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">Nudge for Android</p>
+    <h1>Privacy Policy</h1>
+    <p class="effective-date"><strong>Effective date:</strong> December 5, 2026</p>
+
+    <p>This policy explains how Nudge handles information when you connect your Google account.</p>
+
+    <h2>Google data Nudge accesses</h2>
+    <p>With your permission through Google OAuth, Nudge accesses read-only Google Tasks data using the <code>tasks.readonly</code> scope and Google Calendar events using the <code>calendar.events.readonly</code> scope.</p>
+
+    <h2>How your data is used and stored</h2>
+    <p>Tasks and calendar events are stored locally on your Android device solely to display your pending items inside Nudge and its focus overlay. Nudge has no backend server and does not collect, sell, share, or transmit your Google data or task titles to any third party.</p>
+
+    <h2>Deleting your data and revoking access</h2>
+    <p>You can revoke Nudge's access at any time from your <a href="https://myaccount.google.com/permissions">Google Account permissions page</a>. Uninstalling Nudge removes all Nudge data stored locally on your device.</p>
+
+    <footer>
+      <p>Questions about this policy? Contact <a href="mailto:iamtakdir@gmail.com">iamtakdir@gmail.com</a>.</p>
+      <p><a href="/nudge/">Back to Nudge</a></p>
+    </footer>
+  </main>
+</body>
+</html>

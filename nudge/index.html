@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Nudge syncs your Google Tasks and today's Google Calendar events locally, then reminds you what matters when you open distracting apps.">
+  <title>Nudge — Focus &amp; Task Reminder for Android</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --background: #f5f7fb;
+      --surface: #ffffff;
+      --text: #172033;
+      --muted: #596579;
+      --accent: #315ee8;
+      --border: #e1e6ef;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #101522;
+        --surface: #1a2232;
+        --text: #edf2ff;
+        --muted: #b2bdd0;
+        --accent: #9db4ff;
+        --border: #303b4f;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      padding: 2rem 1rem;
+      display: grid;
+      place-items: center;
+      background: var(--background);
+      color: var(--text);
+      font: 16px/1.7 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    main {
+      width: min(100%, 680px);
+      padding: clamp(2rem, 7vw, 4.5rem);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 1.5rem;
+      box-shadow: 0 1.5rem 4rem rgb(20 35 70 / 8%);
+    }
+
+    .eyebrow {
+      margin: 0 0 .75rem;
+      color: var(--accent);
+      font-size: .8rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2rem, 7vw, 3.25rem);
+      line-height: 1.15;
+      letter-spacing: -.04em;
+    }
+
+    p { margin: 1.25rem 0 0; color: var(--muted); }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .75rem 1.5rem;
+      margin-top: 2rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+
+    a { color: var(--accent); font-weight: 600; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">Focus on what matters</p>
+    <h1>Nudge</h1>
+    <p>Nudge is a personal Android app that syncs your Google Tasks and today's Google Calendar events locally and displays a reminder overlay when you open distracting apps, helping you stay focused on what matters.</p>
+    <nav aria-label="More information">
+      <a href="/nudge/privacy.html">Privacy Policy</a>
+      <a href="mailto:iamtakdir@gmail.com">Contact us</a>
+    </nav>
+  </main>
+</body>
+</html>
